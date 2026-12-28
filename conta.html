@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://akxsfaswzimepiecljyk.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Sua conta no Klyva</title>
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="conta.js" defer></script>
+</head>
+<body>
+<header><a class="logo" href="./"><img src="icone.png" width="36" height="36" alt="">Klyva</a>
+<nav aria-label="Páginas"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></nav></header>
+<main>
+<section id="inicio">
+<h1>Sua conta no Klyva</h1>
+<p class="abre">Esta página abre pelos links dos e-mails do Klyva.</p>
+<p>Para criar uma senha nova, abra o programa, clique em "Esqueci a senha" e use o link que chegar no seu e-mail.</p>
+<noscript><p>Para esta página funcionar, ligue o JavaScript no navegador e abra o link do e-mail de novo.</p></noscript>
+</section>
+<section id="senha" hidden>
+<h1 tabindex="-1">Crie sua senha nova</h1>
+<p class="abre">Ela vale para entrar no programa.</p>
+<form id="formulario" novalidate>
+<label for="nova">Senha nova</label>
+<input id="nova" type="password" autocomplete="new-password" aria-describedby="regra" required>
+<p id="regra" class="dica">Pelo menos 8 caracteres.</p>
+<label for="repetida">Repita a senha</label>
+<input id="repetida" type="password" autocomplete="new-password" required>
+<label class="mostrar"><input id="mostrar" type="checkbox"> Mostrar a senha</label>
+<p id="erro" class="erro" role="alert"></p>
+<button id="salvar">Salvar senha</button>
+</form>
+</section>
+<section id="pronto" hidden>
+<h1 tabindex="-1">Senha trocada</h1>
+<p class="abre">Abra o Klyva e entre com a senha nova.</p>
+<p>Por segurança, a conta sai dos computadores onde estava aberta. É só entrar de novo.</p>
+</section>
+<section id="confirmado" hidden>
+<h1 tabindex="-1">E-mail confirmado</h1>
+<p class="abre">Sua conta está pronta. Volte para o Klyva e entre com seu e-mail e sua senha.</p>
+</section>
+<section id="vencido" hidden>
+<h1 tabindex="-1">Este link não vale mais</h1>
+<p class="abre">Ele venceu ou já foi usado.</p>
+<p>Para trocar a senha, abra o Klyva, clique em "Esqueci a senha" e use o link do e-mail mais novo. Se você estava confirmando o e-mail, tente entrar no programa: ele pode já estar confirmado.</p>
+</section>
+</main>
+<footer>Klyva, em testes. O Klyva não é parceiro do YouTube nem do TikTok. <a href="https://github.com/stydavyd/klyva-site/issues">Contato</a></footer>
+</body>
+</html>
