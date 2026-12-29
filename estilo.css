@@ -16,3 +16,15 @@ li{margin:.4rem 0}
 code{font-size:.9em;overflow-wrap:anywhere}
 section[lang=en]{border-top:1px solid var(--borda);margin-top:3rem}
 footer{border-top:1px solid var(--borda);color:var(--suave);font-size:.9rem;margin-top:3rem}
+[hidden]{display:none!important}
+h1:focus{outline:none}
+form{max-width:24rem;margin-top:2rem}
+label{display:block;font-weight:600;margin:1.25rem 0 .4rem}
+input[type=password],input[type=text]{width:100%;padding:.7rem .8rem;font:inherit;color:var(--texto);background:#18181b;border:1px solid #71717a;border-radius:.5rem}
+input:focus-visible,button:focus-visible{outline:2px solid var(--marca);outline-offset:3px}
+.dica{color:var(--suave);font-size:.9rem;margin:.4rem 0 0}
+.mostrar{display:flex;align-items:center;gap:.6rem;font-weight:400}
+.mostrar input{width:1.1rem;height:1.1rem;accent-color:var(--marca)}
+.erro{color:#fca5a5;min-height:1.65em;margin:1rem 0 .5rem}
+button{padding:.7rem 1.4rem;font:inherit;font-weight:700;color:#09090b;background:var(--marca);border:0;border-radius:.5rem;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
